@@ -1,6 +1,6 @@
-🏆 **Proyecto ganador del 1.er lugar** en el **Hackathon Java · Generation Colombia · Cohorte 15**.
-
 # 🛵 Domi
+
+🏆 **Proyecto ganador del 1.er lugar** en el **Hackathon Java · Generation Colombia · Cohorte 15**.
  
 Aplicación de consola en Java puro desarrollada para el **Hackathon Java · Generation Colombia · Cohorte 15**. Permite gestionar clientes, repartidores y pedidos de Domi en Bogotá, cotizando y asignando automáticamente el repartidor óptimo según distancia, tamaño del pedido, disponibilidad y clima.
  
