@@ -1,4 +1,5 @@
-````markdown
+🏆 **Proyecto ganador del 1.er lugar** en el **Hackathon Java · Generation Colombia · Cohorte 15**.
+
 # 🛵 Domi
  
 Aplicación de consola en Java puro desarrollada para el **Hackathon Java · Generation Colombia · Cohorte 15**. Permite gestionar clientes, repartidores y pedidos de Domi en Bogotá, cotizando y asignando automáticamente el repartidor óptimo según distancia, tamaño del pedido, disponibilidad y clima.
@@ -90,6 +91,3 @@ Creamos la clase `Dron.java` (heredando de `Repartidor`) y solo agregamos la opc
  
 ### 10. Si Domi abre una segunda sede con otro operador, ¿cómo compartirían los clientes y los pedidos?
 Guardando los datos en una **base de datos central** a la que se conecten las dos sedes, en vez de tenerlos en la memoria de cada programa. Así los dos operadores leen y escriben sobre los mismos clientes y pedidos.
-````
- 
----
